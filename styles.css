@@ -39,9 +39,7 @@
   --card-bg: var(--pallete-neutral-750);
   --card-text: var(--pallete-accent-retrogray);
   
-  --about-bg: var(--pallete-main-purple04);
   --about-text: var(--pallete-accent-retrogray);
-  --about-border: var(--pallete-main-blue00);
   --about-light: var(--pallete-main-purple00);
 }
 
@@ -158,7 +156,7 @@ p{
   display: flex;
   justify-content: space-around;
   align-items: center;
-  background-color: transparent !important;
+  background-color: transparent;
   margin-top: 1.5em;
 }
 
@@ -182,6 +180,9 @@ about{
 
   .about-wrapper{
     display: grid;
+    background-color: var(--card-bg);
+    border-color: var(--card-border);
+    padding: 2rem;
   }
 
 
