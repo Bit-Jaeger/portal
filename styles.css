@@ -222,16 +222,12 @@ about{
 
   transition: translate 0.3s ease-out, 
         border-color 0.3s ease-out, 
-        opacity 0.15s ease-out,
-        background-color 0.3s ease-out,
-        color 0.3s ease-out;
+        opacity 0.15s ease-out;
 }
 
 
 .card:hover{
-  background-color: var(--pallete-accent-retrogray);
   border-color: var(--card-border-accent);
-  color: var(--pallete-neutral-800);
   opacity: 95%;
   translate: 0 -0.25rem;
 }
