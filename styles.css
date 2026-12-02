@@ -9,3 +9,48 @@
 /* ##### Idea for card #####*/
 /* transitioning all border sides at once. Maybe it can get "drawn" in a 
 way that makes it look like its drawing all sides at once. */
+.blueprint-row {
+  display: grid;
+  /* Left gutter | Main Content | Right gutter */
+  grid-template-columns: 1fr minmax(0, 64rem) 1fr;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.blueprint-content {
+  grid-column: 2;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+.striped-gutter {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.05) 0,
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 0,
+    transparent 50%
+  );
+  background-size: 10px 10px;
+}
+.border-label-top {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  transform: translateY(-50%); /* Centers text vertically onto the border line */
+  background-color: #0b0f19;   /* Masks the border line behind the text */
+  padding: 0 0.5rem;
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+.border-label-side {
+  position: absolute;
+  top: 1rem;
+  right: 100%;               /* Pushes it just outside the left border */
+  margin-right: 0.75rem;
+  writing-mode: vertical-rl; /* Rotates text 90 degrees clockwise */
+  transform: rotate(180deg); /* Flips it so it reads bottom-to-top */
+  font-family: monospace;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.35);
+}
