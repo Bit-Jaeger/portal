@@ -43,6 +43,30 @@
 
 
 
+header{
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+    .header-logo{
+        display: flex;
+    }
+
+    .header-portal{
+        font-weight: bold;
+        font-size: 2rem;
+
+    }
+
+    .header-chapter-wrapper{
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+
 
 
 /* ##### general idea #####*/
@@ -50,6 +74,14 @@
 .body{
     background-color: var(--bg-primary);
 }
+
+
+
+
+
+
+
+
 
 .body-wrapper{
     display: grid;
