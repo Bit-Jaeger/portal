@@ -4,43 +4,41 @@
 }
 
 :root{
-    --pallete-neutral-999: #090909;
-    --pallete-neutral-800: #121212;
-    --pallete-neutral-750: #242424;
-    --pallete-neutral-500: #555555;
-    --pallete-neutral-300: #8f8f8f;
-    --pallete-neutral-150: #afafaf;
-    --pallete-neutral-000: #ffffff;
 
-
-
-
-    --pallete-neon-green: #E3EF4F;
-    --pallete-neon-blue-500: #0F42C0;
-    --pallete-neon-blue-700: #1F06AC;
-
-    --pallete-terminal-green-300: #08CB00;
-    --pallete-terminal-green-500: #253900;
-    --pallete-terminal-black: #000000;
-    --pallete-terminal-gray: #2b2b2b;
-    --pallete-terminal-offwhite: #EEEEEE;
+    --palette-neutral-999: #090909;
+    --palette-neutral-800: #121212;
+    --palette-neutral-750: #242424;
+    --palette-neutral-500: #555555;
+    --palette-neutral-300: #8f8f8f;
+    --palette-neutral-150: #afafaf;
+    --palette-neutral-000: #ffffff;
+    --palette-neon-green: #E3EF4F;
+    --palette-neon-blue-500: #0F42C0;
+    --palette-neon-blue-700: #1F06AC;
+    --palette-terminal-green-300: #08CB00;
+    --palette-terminal-green-500: #253900;
+    --palette-terminal-black: #000000;
+    --palette-terminal-gray: #2b2b2b;
+    --palette-terminal-offwhite: #EEEEEE;
 }
 
 
-
+:root,
 [data-theme="terminal"]{
-    --bg-primary: var(--pallete-terminal-gray);
-    --bg-secondary: var(--pallete-terminal-green-500);
-    --text-primary: var(--pallete-terminal-offwhite);
-    --accent-color: var(--pallete-terminal-green-300);
+    color-scheme: dark;
+    --bg-primary: var(--palette-terminal-gray);
+    --bg-secondary: var(--palette-terminal-green-500);
+    --text-primary: var(--palette-terminal-offwhite);
+    --accent-color: var(--palette-terminal-green-300);
 }
 
 
-[data-theme="terminal"]{
-    --bg-primary: var(--pallete-neon-blue-500);
-    --bg-secondary: var(--pallete-neon-blue-700);
-    --text-primary: var(--pallete-terminal-offwhite);
-    --accent-color: var(--pallete-neon-green);
+[data-theme="architect"]{
+    color-scheme: light;
+    --bg-primary: var(--palette-neon-blue-500);
+    --bg-secondary: var(--palette-neon-blue-700);
+    --text-primary: var(--palette-terminal-offwhite);
+    --accent-color: var(--palette-neon-green);
 }
 
 
@@ -49,12 +47,40 @@
 
 /* ##### general idea #####*/
 /* Have some borders that actually look like its an architectural note*/
-
-.vertical-line{
-    height: 1px;
-    opacity: 50%;
-    border-block: 1px solid var()
+.body{
+    background-color: var(--bg-primary);
 }
+
+.body-wrapper{
+    display: grid;
+
+
+    width: auto;
+    min-height: 100dvh;
+
+
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    padding-inline: 4rem;
+
+    border-block: 2px solid var(--accent-color);
+}
+
+
+main{
+    display: grid;
+
+    width: auto;
+    min-height: 300px;
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    padding-inline: 4rem;
+
+    border-block: 2px solid var(--accent-color);
+}
+
 
 
 
