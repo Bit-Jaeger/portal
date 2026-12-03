@@ -111,19 +111,18 @@ header{
 .main-wrapper{
     display: grid;
     grid-template-columns:  2px 1fr 2px;
-    grid-template-rows: 300px 2px 300px 2px;
+    grid-template-rows: 300px 300px 300px 300px;
     grid-template-areas: 
-    "sketch-left main1 sketch-right"
-    "sketch-horizontal sketch-horizontal sketch-horizontal"
-    "sketch-left2 main2 sketch-right2"
-    "sketch-horizontal2 sketch-horizontal2 sketch-horizontal2";
+    "sketch-left main sketch-right"
+    "sketch-left main sketch-right"
+    "sketch-left main sketch-right"
+    "sketch-left main sketch-right";
 
 
     width: 100dvw;
     min-height: 100dvh;
 
     padding-inline: 2rem;
-    padding-bottom: 2rem;
 
     background-color: var(--bg-primary);
     color: var(--text-primary);
@@ -133,6 +132,7 @@ header{
 
 
 .sketch{
+    display: inline-block;
     width: 100%;
     height: 100%;
     background-color: var(--accent-color);
