@@ -46,6 +46,10 @@
 header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
+
+
+    padding: 0.5rem;
 
 
 }
@@ -53,17 +57,35 @@ header{
     .header-logo{
         display: flex;
     }
-
-    .header-portal{
-        font-weight: bold;
-        font-size: 2rem;
-
-    }
-
     .header-chapter-wrapper{
         display: flex;
         justify-content: space-between;
+        gap: 0.5rem;
     }
+
+
+
+    
+.header-portal{
+    display: grid;
+    justify-content: center;
+
+
+    font-weight: bold;
+    font-size: 2rem;
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    padding-inline: 4rem;
+
+    border-top: 2px solid var(--accent-color);
+
+}
+.header-portal h1{
+    border-inline: 2px solid var(--accent-color);
+}
+
+
 
 
 
