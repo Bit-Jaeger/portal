@@ -145,6 +145,11 @@ header{
 
 .main{
     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 300px 300px 300px;
+    grid-template-areas: 
+    "card1 card1 ani1";
+
 
     width: auto;
     min-height: 300px;
@@ -155,9 +160,13 @@ header{
 
 }
 
-
+.main-card{
+    display: block;
+}
 
 
 /* ##### Idea for card #####*/
 /* transitioning all border sides at once. Maybe it can get "drawn" in a 
 way that makes it look like its drawing all sides at once. */
+
+
