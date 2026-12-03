@@ -74,7 +74,7 @@ header{
     font-weight: bold;
     font-size: 2rem;
 
-    background-color: var(--bg-primary);
+    background-color: var(--bg-secondary);
     color: var(--text-primary);
     padding-inline: 4rem;
 
@@ -82,7 +82,9 @@ header{
 
 }
 .header-portal h1{
+    padding: 0.5rem;
     border-inline: 2px solid var(--accent-color);
+
 }
 
 
@@ -94,7 +96,8 @@ header{
 /* ##### general idea #####*/
 /* Have some borders that actually look like its an architectural note*/
 .body{
-    background-color: var(--bg-primary);
+    background-color: var(--bg-secondary);
+
 }
 
 
@@ -105,23 +108,25 @@ header{
 
 
 
-.body-wrapper{
+.main-wrapper{
     display: grid;
-    grid-template-columns:  1rem 1fr 1rem;
-    grid-template-rows: 300px 2px;
+    grid-template-columns:  2px 1fr 2px;
+    grid-template-rows: 300px 2px 300px 2px;
     grid-template-areas: 
-    "sketch main sketch"
-    "sketch sketch sketch";
+    "sketch-left main1 sketch-right"
+    "sketch-horizontal sketch-horizontal sketch-horizontal"
+    "sketch-left2 main2 sketch-right2"
+    "sketch-horizontal2 sketch-horizontal2 sketch-horizontal2";
 
 
-    width: auto;
+    width: 100dvw;
     min-height: 100dvh;
 
-
+    padding-inline: 2rem;
+    padding-bottom: 2rem;
 
     background-color: var(--bg-primary);
     color: var(--text-primary);
-    padding-inline: 4rem;
 
     border-block: 2px solid var(--accent-color);
 }
@@ -138,17 +143,16 @@ header{
 
 
 
-main{
+.main{
     display: grid;
 
     width: auto;
     min-height: 300px;
 
-    background-color: var(--bg-primary);
+    background-color: var(--bg-sec);
     color: var(--text-primary);
-    padding-inline: 4rem;
+    padding: 1rem;
 
-    border-block: 2px solid var(--accent-color);
 }
 
 
