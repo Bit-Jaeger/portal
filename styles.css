@@ -30,6 +30,9 @@
     --bg-secondary: var(--palette-terminal-green-500);
     --text-primary: var(--palette-terminal-offwhite);
     --accent-color: var(--palette-terminal-green-300);
+    --card-text: var(--palette-neutral-800);
+    --card-bg: var(--palette-neutral-750);
+
 }
 
 
@@ -39,6 +42,10 @@
     --bg-secondary: var(--palette-neon-blue-700);
     --text-primary: var(--palette-terminal-offwhite);
     --accent-color: var(--palette-neon-green);
+    --card-text: var(--palette-terminal-offwhite);
+    --card-bg: var(--palette-neutral-750);
+
+
 }
 
 
@@ -154,14 +161,33 @@ header{
     width: auto;
     min-height: 300px;
 
-    background-color: var(--bg-sec);
+    background-color: var(--bg-primary);
     color: var(--text-primary);
     padding: 1rem;
 
 }
 
 .main-card{
-    display: block;
+    padding: 4rem;
+    position: relative;
+    display: grid;
+
+
+    color: var(--card-text);
+    background-color: var(--card-bg);
+}
+.main-card::before{
+    content: "";
+    position: absolute;
+    opacity: 30%;
+    inset: 0;
+    border-top: 2px solid var(--accent-color);
+    height: 2px;
+    width: 200dvw;
+    transform: translateX(-50%);
+    overflow-inline: clip;
+
+
 }
 
 
