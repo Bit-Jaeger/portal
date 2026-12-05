@@ -49,7 +49,14 @@
 
 
 }
-
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-accent: var(--accent-color);
+  --color-card-text: var(--card-text);
+  --color-card-bg: var(--card-bg);
+}
 
 
 header{
@@ -63,9 +70,6 @@ header{
 
 }
 
-    .header-logo{
-        display: flex;
-    }
     .header-chapter-wrapper{
         display: flex;
         justify-content: space-between;
@@ -88,11 +92,6 @@ header{
     padding-inline: 4rem;
 
     border-top: 2px solid var(--accent-color);
-
-}
-.header-portal h1{
-    padding: 0.5rem;
-    border-inline: 2px solid var(--accent-color);
 
 }
 
