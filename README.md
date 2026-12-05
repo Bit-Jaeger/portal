@@ -34,7 +34,7 @@ Portal will be a multi-page personal website to get a gist of what I did and who
 ├── README.md
 └── styles.css
 
-'''
+```
 
 ## A word about how this project was made
 ### legacy
