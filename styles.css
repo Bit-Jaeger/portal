@@ -183,6 +183,10 @@ header{
   color: var(--accent-color);
   font-style:italic;
 }
+    .card-desc p{
+      height: 100%;
+      padding: 0;
+    }
 
 
 .main-card-borders{
