@@ -33,7 +33,6 @@ Portal will be a multi-page personal website to get a gist of what I did and who
 ├── package-lock.json
 ├── README.md
 └── styles.css
-
 ```
 
 ## A word about how this project was made
@@ -43,7 +42,7 @@ The legacy/ directory contains everything I first developed. As this is my first
 ### landing page
 The landing page was partially done without any framework whatsoever. I did force myself to not use any AI during that process and do it a very slow and tideous way (at least I think so) in order to learn as much as I can. Even after installing [Tailwind][https://tailwindcss.com/]  I decided to not migrate any of the landing page to tailwind and fully develop it on my own.
 
-### subpages
+### subpages and projects
 All of the subpages are done with Tailwind to step up my development process and to get used to the framework as it is providing an in my opinion great development process. I want to note that only the framework has been used - no AI generated code is to be used since it would totally go against my feeling of "learning".
 
 ## Fork
