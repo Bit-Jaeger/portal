@@ -53,6 +53,7 @@
 
 header{
     display: flex;
+    position: sticky;
     justify-content: space-between;
     align-items: center;
 
@@ -161,8 +162,9 @@ header{
 .main{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 300px 300px 300px;
+    grid-template-rows: 1rem 300px 1rem 300px;
     grid-template-areas: 
+    "card1-desc card1-desc ani1-desc"
     "card1 card1 ani1";
 
 
@@ -174,6 +176,14 @@ header{
     padding: 1rem;
 
 }
+
+.card-desc{
+
+  opacity: 70%;
+  color: var(--accent-color);
+  font-style:italic;
+}
+
 
 .main-card-borders{
     padding-block: 0.6rem;
