@@ -12,6 +12,7 @@ Portal will be a multi-page personal website to get a gist of what I did and who
 
 
 ## Structure
+```text
 .
 ├── assets
 │   ├── icons
@@ -32,7 +33,7 @@ Portal will be a multi-page personal website to get a gist of what I did and who
 ├── package-lock.json
 ├── README.md
 └── styles.css
-
+'''
 
 ## A word about how this project was made
 ### legacy
