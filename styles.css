@@ -136,11 +136,11 @@ header{
     display: inline-block;
     width: 100%;
     height: 100%;
-    opacity: 70%;
+    opacity: 20%;
     background-image: repeating-linear-gradient(
         45deg,
         var(--accent-color) 0 4px,
-        var(--bg-primary) 4px 8px
+        var(--bg-primary) 4px 10px
     );
 
 }
@@ -167,7 +167,7 @@ header{
 
 }
 
-.main-card{
+.main-card-borders{
     padding-block: 0.4rem;
     padding-inline: 0.8rem;
     position: relative;
@@ -179,8 +179,8 @@ header{
 
     color: var(--card-text);
 }
-.main-card::before,
-.main-card::after{
+.main-card-borders::before,
+.main-card-borders::after{
     content: "";
     position: absolute;
     opacity: 30%;
@@ -192,16 +192,19 @@ header{
     overflow-inline: clip;
 }
 
-.main-card::before{
+.main-card-borders::before{
     top: 0;
 }
 
-.main-card::after{
+.main-card-borders::after{
     bottom: 0;
 }
 
+    .main-card-descriptor{
+        display: grid;
+    }
 
-    .main-card-card{
+    .main-card{
         display: flex;
         border-radius: 1rem;
         border: 2px solid;
