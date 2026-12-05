@@ -137,13 +137,21 @@ header{
     width: 100%;
     height: 100%;
     opacity: 20%;
-    background-image: repeating-linear-gradient(
+}
+    .sketch-left{
+            background-image: repeating-linear-gradient(
         45deg,
         var(--accent-color) 0 4px,
         var(--bg-primary) 4px 10px
     );
-
-}
+    }
+    .sketch-right{
+            background-image: repeating-linear-gradient(
+        135deg,
+        var(--accent-color) 0 4px,
+        var(--bg-primary) 4px 10px
+    );
+    }
 
 
 
@@ -168,12 +176,12 @@ header{
 }
 
 .main-card-borders{
-    padding-block: 0.4rem;
+    padding-block: 0.6rem;
     padding-inline: 0.8rem;
     position: relative;
     display: grid;
 
-    border-inline: 2px solid color-mix(in srgb, var(--accent-color) 30%, transparent);
+    border-inline: 2px dashed color-mix(in srgb, var(--accent-color) 30%, transparent);
 
 
 
@@ -185,7 +193,7 @@ header{
     position: absolute;
     opacity: 30%;
     left: 0;
-    border-top: 2px solid var(--accent-color);
+    border-top: 2px dashed var(--accent-color);
     height: 2px;
     width: 200dvw;
     transform: translateX(-50%);
