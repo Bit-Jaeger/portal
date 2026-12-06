@@ -115,11 +115,24 @@ about{
         display: grid;
 
         border: 2px solid var(--accent-color);
-        border-radius: 1rem;
-        padding: 1rem;
         margin-inline: 7rem;
         background-color: var(--bg-primary);
     }
+
+
+        .about-card-header{
+            display: flex;
+            background-color: var(--palette-neutral-300);
+            justify-content: space-between;
+        }
+            .about-card-header-icons{
+                display: flex; 
+                justify-content: space-around;
+            }
+                .about-card-header-icons p{
+                    font-weight: bold;
+                    padding: 0.2rem;
+                }
 
 
 .main-wrapper{
