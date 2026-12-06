@@ -124,14 +124,19 @@ about{
             display: flex;
             background-color: var(--palette-neutral-300);
             justify-content: space-between;
+            padding: 0.2rem;
         }
             .about-card-header-icons{
                 display: flex; 
                 justify-content: space-around;
+                min-width: 5rem;
+                background-color: var(--bg-secondary);
+                border: 1px solid var(--accent-color);
+
             }
                 .about-card-header-icons p{
                     font-weight: bold;
-                    padding: 0.2rem;
+                    
                 }
 
 
