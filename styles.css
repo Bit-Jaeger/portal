@@ -106,7 +106,20 @@ header{
 
 
 
+about{
+    margin-inline: 6rem;
+    margin-block: 8rem;
+}
 
+    .about-card{
+        display: grid;
+
+        border: 2px solid var(--accent-color);
+        border-radius: 1rem;
+        padding: 1rem;
+        margin-inline: 7rem;
+        background-color: var(--bg-primary);
+    }
 
 
 .main-wrapper{
