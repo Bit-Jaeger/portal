@@ -84,7 +84,7 @@ header{
     color: var(--text-primary);
     padding-inline: 4rem;
 
-    border-top: 2px solid var(--accent-color);
+    border-block: 2px solid var(--accent-color);
 
 }
 
