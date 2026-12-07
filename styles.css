@@ -32,7 +32,7 @@
     --bg-secondary: var(--palette-terminal-green-500);
     --text-primary: var(--palette-terminal-offwhite);
     --accent-color: var(--palette-terminal-green-300);
-    --card-text: var(--palette-neutral-150);
+    --text-secondary: var(--palette-neutral-300);
     --card-bg: var(--palette-neutral-750);
 
 }
@@ -44,7 +44,7 @@
     --bg-secondary: var(--palette-neon-blue-700);
     --text-primary: var(--palette-terminal-offwhite);
     --accent-color: var(--palette-neon-green);
-    --card-text: var(--palette-terminal-offwhite);
+    --text-secondary: var(--palette-terminal-offwhite);
     --card-bg: var(--palette-neutral-750);
 
 
@@ -114,10 +114,10 @@ body{
 
 
 
-
 about{
     margin-inline: 6rem;
     margin-block: 8rem;
+    font-weight: bold;
 }
 
     .about-card{
@@ -182,6 +182,15 @@ about{
                 padding: 1rem;
                 
             }
+            .about-card-desc{
+                color: var(--text-secondary);
+            }
+            .about-card-desc p:nth-child(1){
+                color: var(--text-primary);
+            }
+
+
+
 
 
             .about-card-card-wrapper{
@@ -210,7 +219,7 @@ about{
                         justify-content: center;
                     }
                     .about-overview-box p:nth-child(2){
-                        color: gray;
+                        color: var(--text-secondary);
                         font-size:small;
                     }
 
@@ -318,7 +327,6 @@ about{
 
 
 
-    color: var(--card-text);
 }
 .main-card-borders::before,
 .main-card-borders::after{
