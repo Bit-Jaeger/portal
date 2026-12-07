@@ -120,7 +120,7 @@ about{
         display: grid;
 
         border: 2px solid var(--accent-color);
-        margin-inline: 7rem;
+        margin-inline: 20rem;
         background-color: var(--bg-primary);
     }
 
