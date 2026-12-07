@@ -80,11 +80,15 @@ header{
     font-weight: bold;
     font-size: 2rem;
 
-    background-color: var(--bg-secondary);
     color: var(--text-primary);
     padding-inline: 4rem;
 
     border-block: 2px solid var(--accent-color);
+            background-image: repeating-linear-gradient(
+          0deg,
+          color-mix(in srgb, var(--accent-color) 30%, transparent) 0 1px,
+          var(--bg-primary) 1px 6px
+        );
 
 }
 
@@ -167,6 +171,27 @@ about{
                     }
 
 
+
+        .about-card-main{
+            display: flex;
+        }
+
+            .about-card-desc{
+                display: flex;
+                flex-direction: column;
+                padding: 1rem;
+            }
+
+
+            .about-card-card-wrapper{
+                display: flex;
+                border-left: 1px solid var(--accent-color);
+                padding: 1rem;
+            }
+
+
+
+
 .main-wrapper{
     display: grid;
     grid-template-columns:  2rem 1fr 2rem;
@@ -241,8 +266,9 @@ about{
 
   opacity: 70%;
   color: var(--accent-color);
-  font-style:italic;
-  font-family: "micro 5";
+  font-family: "Press Start 2P";
+  font-size: xx-small;
+
 }
     .card-desc p{
       height: 100%;
