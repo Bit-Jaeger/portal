@@ -122,6 +122,11 @@ about{
         border: 2px solid var(--accent-color);
         margin-inline: 20rem;
         background-color: var(--bg-primary);
+        background-image: repeating-linear-gradient(
+          0deg,
+          color-mix(in srgb, var(--accent-color) 30%, transparent) 0 1px,
+          var(--bg-primary) 1px 6px
+        );
     }
 
 
@@ -194,10 +199,10 @@ about{
     opacity: 20%;
 }
     .sketch-left{
-            background-image: repeating-linear-gradient(
-        45deg,
-        var(--accent-color) 0 4px,
-        var(--bg-primary) 4px 10px
+      background-image: repeating-linear-gradient(
+      45deg,
+      var(--accent-color) 0 4px,
+      var(--bg-primary) 4px 10px
     );
     }
     .sketch-right{
