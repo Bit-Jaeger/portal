@@ -1,7 +1,7 @@
 
 
 *{
-    margin: 0;
+    margin-inline: 0;
     padding: 0;
 }
 
@@ -32,7 +32,7 @@
     --bg-secondary: var(--palette-terminal-green-500);
     --text-primary: var(--palette-terminal-offwhite);
     --accent-color: var(--palette-terminal-green-300);
-    --card-text: var(--palette-neutral-800);
+    --card-text: var(--palette-neutral-150);
     --card-bg: var(--palette-neutral-750);
 
 }
@@ -92,14 +92,19 @@ header{
 
 
 
+.jersey-25-regular {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
 
 
 /* ##### general idea #####*/
 /* Have some borders that actually look like its an architectural note*/
-.body{
-    background-color: var(--bg-secondary);
-
+body{
+    font-family: 'Jersey 25', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
+
 
 
 
@@ -172,6 +177,7 @@ about{
     min-height: 100dvh;
 
 
+
     background-color: var(--bg-primary);
     color: var(--text-primary);
 
@@ -222,6 +228,7 @@ about{
     background-color: var(--bg-primary);
     color: var(--text-primary);
     padding: 1rem;
+    overflow: hidden;
 
 }
 
@@ -230,6 +237,7 @@ about{
   opacity: 70%;
   color: var(--accent-color);
   font-style:italic;
+  font-family: "micro 5";
 }
     .card-desc p{
       height: 100%;
@@ -259,7 +267,6 @@ about{
     height: 2px;
     width: 200dvw;
     transform: translateX(-50%);
-    overflow-inline: clip;
 }
 
 .main-card-borders::before{
@@ -276,7 +283,6 @@ about{
 
     .main-card{
         display: flex;
-        border-radius: 1rem;
         border: 2px solid;
         border-color: var(--accent-color);
         background-color: var(--card-bg);
