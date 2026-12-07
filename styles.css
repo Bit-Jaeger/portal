@@ -127,6 +127,14 @@ about{
             padding: 0.2rem;
             border-bottom: 2px solid var(--accent-color);
         }
+
+
+        .about-card-header h1{
+            color: var(--card-text);
+            font-weight: bold;
+            text-transform: uppercase;
+            text-shadow: 0.1rem 0.1rem var(--accent-color);
+        }
             .about-card-header-icons{
                 display: flex; 
                 justify-content: space-around;
@@ -137,8 +145,8 @@ about{
             /* TODO: transition*/
                 .about-card-header-icons p{
                     font-weight: bold;
-                    background-color: var(--bg-secondary);
                     padding: 0.2rem;
+                    background-color: var(--bg-secondary);
 
                 }
                     .about-card-header-icons p:hover{
