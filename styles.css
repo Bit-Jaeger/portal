@@ -188,7 +188,24 @@ about{
             .about-card-desc p:nth-child(1){
                 color: var(--text-primary);
             }
+            /*
+Source - https://stackoverflow.com/a/16344389
+Posted by Mr. Alien, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-08, License - CC BY-SA 4.0
+*/
 
+            .about-card-desc::after {
+                width: 0.6rem;
+                height: 1.1rem;
+                background-color: var(--accent-color);
+                animation: blinker 1s linear infinite;
+            }
+            
+            @keyframes blinker {
+                50% {
+                opacity: 0;
+                }
+            }
 
 
 
