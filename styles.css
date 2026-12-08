@@ -194,14 +194,17 @@ Posted by Mr. Alien, modified by community. See post 'Timeline' for change histo
 Retrieved 2026-12-08, License - CC BY-SA 4.0
 */
 
-            .blinker::after {
+            .blinker {
                 width: 0.6rem;
                 height: 1.1rem;
                 background-color: var(--accent-color);
-                animation: blinker 1s linear infinite;
+                animation: blinker 1s step-end infinite;
             }
             
             @keyframes blinker {
+                0%, 100% {
+                    opacity: 100%;
+                }
                 50% {
                 opacity: 0;
                 }
