@@ -193,7 +193,7 @@ Source - https://stackoverflow.com/a/16344389
 Posted by Mr. Alien, modified by community. See post 'Timeline' for change history
 Retrieved 2026-12-08, License - CC BY-SA 4.0
 */
-
+/* TODO: fix blinker and get it applied to the paragraph instead of creating a new div*/
             .blinker {
                 width: 0.6rem;
                 height: 1.1rem;
@@ -324,7 +324,6 @@ Retrieved 2026-12-08, License - CC BY-SA 4.0
 }
 
 .card-desc{
-
   opacity: 70%;
   color: var(--accent-color);
   font-family: "Press Start 2P";
@@ -390,4 +389,20 @@ way that makes it look like its drawing all sides at once. */
 .ani1-canvas{
     height: 100%;
     width: 100%;
+}
+
+
+
+
+
+
+
+
+/* ###### Footer ######*/
+footer{
+    min-height: 50px;
+
+
+    border-bottom: 2px solid var(--accent-color);
+    background-color: var(--bg-primary);
 }
