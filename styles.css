@@ -309,8 +309,8 @@ Retrieved 2026-12-08, License - CC BY-SA 4.0
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1rem 300px 1rem 300px;
     grid-template-areas: 
-    "card1-desc card1-desc ani1-desc"
-    "card1 card1 ani1";
+    "card1-desc ani1-desc card2-desc"
+    "card1 ani1 card2";
 
 
     width: auto;
@@ -333,6 +333,8 @@ Retrieved 2026-12-08, License - CC BY-SA 4.0
     .card-desc p{
       height: 100%;
       padding: 0;
+      width: 100%;
+      font-size: clamp(0.2rem, 0.5rem, 1rem);
     }
 
 
